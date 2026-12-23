@@ -1,10 +1,11 @@
 package com.demo.mydemo;
 
 import com.demo.mydemo.Application.Service.Service;
+import com.demo.mydemo.Infrastructure.repository.interfaces.IUserRepository;
 import com.demo.mydemo.domain.entitties.Address;
 import com.demo.mydemo.domain.entitties.Tags;
 import com.demo.mydemo.domain.entitties.User;
-import com.demo.mydemo.models.repository.interfaces.IUserRepository;
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;

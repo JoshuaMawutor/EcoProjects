@@ -1,9 +1,10 @@
 package com.demo.mydemo.Application.Service;
 
+import com.demo.mydemo.Infrastructure.repository.interfaces.*;
 import com.demo.mydemo.domain.entitties.Category;
 import com.demo.mydemo.domain.entitties.Products;
 import com.demo.mydemo.domain.entitties.User;
-import com.demo.mydemo.models.repository.interfaces.*;
+
 import jakarta.transaction.Transactional;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Component;
@@ -61,14 +62,14 @@ public class Service {
         productRepository.save(products);
     }
 
-    @Transactional
-    public void MannageUserProfile(){
-        var user = userRepository.findById(2L).orElseThrow();
-        var products = productRepository.findAll();
-        products.forEach(user::FavProducts);
-        userRepository.save(user);
+    // @Transactional
+    // public void MannageUserProfile(){
+    //     var user = userRepository.findById(2L).orElseThrow();
+    //     var products = productRepository.findAll();
+    //     products.forEach(user::FavProducts);
+    //     userRepository.save(user);
 
-    }
+    // }
 
     @Transactional
     public void GetProducts(){

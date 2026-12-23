@@ -54,30 +54,6 @@ public class User {
     )
     private Set<Products>  products= new HashSet<>();
 
-    public void addAddress(Address address) {
-        addresses.add(address);
-        address.setUser(this);
-    }
-
-    public void removeAddress(Address address) {
-        addresses.remove(address);
-        address.setUser(null);
-    }
-
-    public void addTag(Tags tag) {
-        tags.add(tag);
-        tag.getUsers().add(this);
-    }
-
-    public void removeTag(Tags tag) {
-        tags.remove(tag);
-        tag.getUsers().remove(this);
-    }
-
-    public void FavProducts(Products product){
-        products.add(product);
-        product.getUsers().add(this);
-    }
-
+    
 }
 

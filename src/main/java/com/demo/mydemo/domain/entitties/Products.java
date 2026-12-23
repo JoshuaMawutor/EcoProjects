@@ -6,6 +6,8 @@ import java.math.BigDecimal;
 import java.util.HashSet;
 import java.util.Set;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 @Getter
 @Setter
 @ToString(exclude = {"users","category"})
@@ -33,6 +35,7 @@ public class Products {
 
     @Builder.Default
     @ManyToMany(mappedBy = "products")
+    @JsonIgnore
     private Set<User> users = new HashSet<>();
 
 }

@@ -1,4 +1,4 @@
-package com.demo.mydemo.models.repository.interfaces;
+package com.demo.mydemo.Infrastructure.repository.interfaces;
 
 import com.demo.mydemo.domain.DTOs.ProductsDto;
 import com.demo.mydemo.domain.entitties.Products;
