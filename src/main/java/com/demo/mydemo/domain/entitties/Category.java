@@ -6,6 +6,8 @@ import lombok.*;
 import java.util.HashSet;
 import java.util.Set;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
+
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
@@ -26,5 +28,6 @@ public class Category {
 
     @ToString.Exclude
     @OneToMany(mappedBy = "category")
+    @JsonIgnore
     private Set<Products>  products = new HashSet<>();
 }

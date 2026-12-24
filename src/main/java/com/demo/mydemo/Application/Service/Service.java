@@ -75,7 +75,6 @@ public class Service {
     public void GetProducts(){
         var products = productRepository.findByNameContainingIgnoreCase("Product");
         products.forEach(System.out::println);
-        //System.out.println(products);
     }
 
     @Transactional

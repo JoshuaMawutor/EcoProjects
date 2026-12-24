@@ -34,6 +34,7 @@ public class User {
     private Profile profile;
 
     @OneToMany(mappedBy = "user",  cascade =  {CascadeType.REMOVE, CascadeType.PERSIST})
+    @Builder.Default
     private List<Address> addresses = new ArrayList<>();
 
     @ManyToMany
